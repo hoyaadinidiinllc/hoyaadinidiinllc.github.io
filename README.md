@@ -16,4 +16,4 @@ No build step, package installation, analytics, cookies, third-party fonts, or b
 
 The site is informational. Add app-specific support and privacy pages as actual apps and data practices are defined.
 
-To verify website ownership later, add the exact HTML file or meta tag provided by Google Search Console to this site, using the LLC's Google account.
+Google Search Console ownership verification uses `google6daeb23236c33810.html` in the repository root. Keep its filename and contents unchanged, including after verification succeeds, so ownership remains verified.
